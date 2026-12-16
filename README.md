@@ -1,24 +1,25 @@
-# 💫 About Me:
+# Hola, soy Algenis De Los Santos López 👋
 
-<br>Hello World! 👋 I'm Algenis, un apasionado programador full stack, 
-My thirst for knowledge and my constant desire to refine my skills drive me to explore new technologies and trends in the world of development.<br><br>
-With a results-oriented mindset and an unstoppable work ethic, I strive to excel in everything I do. My goal is not just to meet expectations, but to exceed them.<br><br>If you are looking for a versatile, creative, and committed programmer who can bring significant value to your team, look no further! I am ready to face new challenges and contribute to the success of your project. Let's create something amazing together!
+**Analista Programador | C# / .NET | SQL Server | React** · Distrito Nacional, República Dominicana
 
-## 🌐 Socials:
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/algenisdelossantoslopez)
+Desarrollo sistemas de información empresariales en todo su ciclo de vida: levantamiento de requerimientos, diseño, desarrollo con C# / .NET y bases de datos relacionales, pruebas, documentación y soporte. Técnico en Desarrollo de Software (ITLA), estudiante de Ingeniería en Tecnologías Computacionales (UNIBE) y con formación certificada en ciberseguridad.
 
-# 💻 My Tech Stack:
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,cs,dotnet,bootstrap,php,py,java,cpp,react,azure,anaconda,devto,github,openshift,mysql,sqlite,figma,replit,vscode,linux)](https://skillicons.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Algenis%20De%20Los%20Santos-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/algenisdelossantoslopez)
 
-<!--![](https://github-readme-stats.vercel.app/api?username=AlgenisLopez03&theme=algolia&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=AlgenisLopez03&theme=algolia&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AlgenisLopez03&theme=algolia&hide_border=false&include_all_commits=false&count_private=false&layout=compact)  -->
+## 🚀 Proyectos destacados
 
-<div align="center">
-  <img  src="https://github.com/1999AZZAR/1999AZZAR/blob/readme/resources/img/grid-snake.svg"
-       alt="snake" /></a>
-</div>
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| [User Explorer — API](https://github.com/AlgenisLopez03/UserExplorer.WebApi) · [Web](https://github.com/AlgenisLopez03/UserExplorerWeb) | API REST con arquitectura limpia y el frontend que la consume | .NET 10, EF Core, SQL Server, FluentValidation, React, TypeScript |
+| [Gestor de Turnos — API](https://github.com/AlgenisLopez03/api_turnoexpress) · [Web](https://github.com/AlgenisLopez03/TurnoExpress) | Trabajo de grado en equipo: plataforma de citas para negocios | .NET 8, Identity + JWT, EF Core, SQL Server, React, Flutter |
+| [API Restaurante](https://github.com/AlgenisLopez03/API_Restaurant) | API REST con roles de administrador y mesero | ASP.NET Core, arquitectura Onion, Identity + JWT, EF Core, AutoMapper |
+| [HerramientaStock](https://github.com/AlgenisLopez03/HerramientaStock) | Sistema de escritorio de productos, compras y ventas | C#, .NET Framework 4.8, Windows Forms, SQL Server, procedimientos almacenados |
+| [Automatización con Ansible](https://github.com/AlgenisLopez03/-Automatizacion_con_Ansible) · [CI/CD](https://github.com/AlgenisLopez03/practica_devOps_CI-CD-) | Prácticas de DevOps | Ansible, Vagrant, GitHub Actions, Jest |
 
-[![](https://visitcount.itsvg.in/api?id=AlgenisLopez03&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🛠️ Tecnologías
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![Tecnologías](https://skillicons.dev/icons?i=cs,dotnet,react,nextjs,ts,js,html,css,tailwind,bootstrap,postgres,mysql,azure,docker,git,github,githubactions,ansible,linux,kali,windows,vscode,visualstudio,postman,py,java,php&perline=9)](https://skillicons.dev)
+
+- **Bases de datos:** SQL Server, PostgreSQL, MySQL, Oracle
+- **Power Platform:** Power Apps, Power Automate, Power Fx, SharePoint, Office Scripts
+- **Ciberseguridad:** formación certificada (Cisco Networking Academy, CNCS) y Kali Linux
