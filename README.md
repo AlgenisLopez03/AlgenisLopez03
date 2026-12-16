@@ -22,13 +22,16 @@ Desarrollo sistemas de información empresariales en todo su ciclo de vida: leva
 
 ## 🚀 Proyectos destacados
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [User Explorer — API](https://github.com/AlgenisLopez03/UserExplorer.WebApi) · [Web](https://github.com/AlgenisLopez03/UserExplorerWeb) | API REST con arquitectura limpia y el frontend que la consume | .NET 10, EF Core, SQL Server, FluentValidation, React, TypeScript |
-| [Gestor de Turnos — API](https://github.com/AlgenisLopez03/api_turnoexpress) · [Web](https://github.com/AlgenisLopez03/TurnoExpress) | Trabajo de grado en equipo: plataforma de citas para negocios | .NET 8, Identity + JWT, EF Core, SQL Server, React, Flutter |
-| [API Restaurante](https://github.com/AlgenisLopez03/API_Restaurant) | API REST con roles de administrador y mesero | ASP.NET Core, arquitectura Onion, Identity + JWT, EF Core, AutoMapper |
-| [HerramientaStock](https://github.com/AlgenisLopez03/HerramientaStock) | Sistema de escritorio de productos, compras y ventas | C#, .NET Framework 4.8, Windows Forms, SQL Server, procedimientos almacenados |
-| [Automatización con Ansible](https://github.com/AlgenisLopez03/-Automatizacion_con_Ansible) · [CI/CD](https://github.com/AlgenisLopez03/practica_devOps_CI-CD-) | Prácticas de DevOps | Ansible, Vagrant, GitHub Actions, Jest |
+<p align="center">
+  <a href="https://github.com/AlgenisLopez03/UserExplorer.WebApi"><img src="assets/proyectos/user-explorer.svg" width="49%" alt="User Explorer: API REST en .NET 10 y frontend en React con TypeScript" /></a>
+  <a href="https://github.com/AlgenisLopez03/api_turnoexpress"><img src="assets/proyectos/gestor-de-turnos.svg" width="49%" alt="Gestor de Turnos: plataforma de citas con .NET 8, React y Flutter" /></a>
+  <a href="https://github.com/AlgenisLopez03/API_Restaurant"><img src="assets/proyectos/api-restaurante.svg" width="49%" alt="API Restaurante: ASP.NET Core con Identity y JWT" /></a>
+  <a href="https://github.com/AlgenisLopez03/HerramientaStock"><img src="assets/proyectos/herramienta-stock.svg" width="49%" alt="HerramientaStock: C#, .NET Framework y SQL Server" /></a>
+  <a href="https://github.com/AlgenisLopez03/-Automatizacion_con_Ansible"><img src="assets/proyectos/automatizacion-ansible.svg" width="49%" alt="Automatización con Ansible y Vagrant" /></a>
+  <a href="https://github.com/AlgenisLopez03/practica_devOps_CI-CD-"><img src="assets/proyectos/ci-cd-github-actions.svg" width="49%" alt="CI/CD con GitHub Actions y Jest" /></a>
+</p>
+
+<p align="center"><sub>Frontends: <a href="https://github.com/AlgenisLopez03/UserExplorerWeb">UserExplorerWeb</a> · <a href="https://github.com/AlgenisLopez03/TurnoExpress">TurnoExpress</a></sub></p>
 
 ## 🛠️ Tecnologías
 
